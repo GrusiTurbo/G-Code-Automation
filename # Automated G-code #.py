@@ -38,7 +38,6 @@ def AlterAndRemove(InputString, NewString, LineNbr):
     return InputString
 
 def Add(InputString, NewString, LineNbr):
-    # IS = InputString.splitlines()
     NS = NewString.splitlines()
     
     if isinstance(LineNbr, np.ndarray):
